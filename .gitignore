@@ -1,0 +1,19 @@
+# Original game assets & backups (NEVER commit copyrighted game files)
+*.lnk
+*.bin
+backup/
+_ukrainizer_backup/
+
+# Build & release binaries (published via GitHub Releases, not git history)
+build/
+release/
+*.exe
+*.zip
+*.dat
+
+# Python / IDE / OS
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
