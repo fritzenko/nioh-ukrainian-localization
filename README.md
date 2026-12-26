@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/nioh_uk_banner.jpg" alt="Nioh: Complete Edition — Українська локалізація" width="100%">
+</p>
+
 # Nioh: Complete Edition — Українська локалізація (100%)
 
 [![Release](https://img.shields.io/github/v/release/fritzenko/nioh-ukrainian-localization?label=Реліз&color=d4af55)](https://github.com/fritzenko/nioh-ukrainian-localization/releases/latest)
