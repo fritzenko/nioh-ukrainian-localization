@@ -19,8 +19,8 @@
 
 | Файл | Розмір | Призначення |
 |---|---|---|
-| [**Nioh_UK_Installer_v1.0.exe**](https://github.com/fritzenko/nioh-ukrainian-localization/releases/download/v1.0.0/Nioh_UK_Installer_v1.0.exe) | 1.80 МБ | Самодостатній інсталятор для Windows (автопошук гри, 1 клік, резервна копія) |
-| [**Nioh_UK_Installer_v1.0.zip**](https://github.com/fritzenko/nioh-ukrainian-localization/releases/download/v1.0.0/Nioh_UK_Installer_v1.0.zip) | 1.76 МБ | Архів з інсталятором та інструкцією `README_UK.txt` |
+| [**Nioh_UK_Installer_v1.0.exe**](https://github.com/fritzenko/nioh-ukrainian-localization/releases/download/v1.0.0/Nioh_UK_Installer_v1.0.exe) | 1.94 МБ | Самодостатній інсталятор для Windows (автопошук гри, 1 клік, резервна копія) |
+| [**Nioh_UK_Installer_v1.0.zip**](https://github.com/fritzenko/nioh-ukrainian-localization/releases/download/v1.0.0/Nioh_UK_Installer_v1.0.zip) | 1.90 МБ | Архів з інсталятором та інструкцією `README_UK.txt` |
 | [**SHA256.txt**](https://github.com/fritzenko/nioh-ukrainian-localization/releases/download/v1.0.0/SHA256.txt) | 325 Б | Контрольні суми SHA-256 для перевірки файлів |
 
 > **Усі релізи:** [github.com/fritzenko/nioh-ukrainian-localization/releases](https://github.com/fritzenko/nioh-ukrainian-localization/releases/latest)
@@ -35,7 +35,7 @@
 * **Сучасна українська транскрипція з японської (система О. Коваленка):** усі імена, клани, топоніми й терміни передано напряму з японської без російської прокладки Поліванова (*Тачібана Мунешіґе, Ішіда Міцунарі, Токуґава Ієясу, Тойотомі Хідейоші, Шіма Сакон, Чюґоку, Секіґахара, очьоко, кусаріґама, доджьо, нінджюцу, шьоґун* — див. [glossary.md](glossary.md)).
 * **Виправлення помилок офіційної локалізації:** виправлено скопійовані описи обладунку Воїна Заходу, плутанину імен Хідейоші/Хідейорі, «Синдзюку» замість *Шінґіку*, пропущені речення в описах зброї тощо.
 * **Автоматичний QA-аудит (`0` помилок):** 0 неперекладених рядків, 0 російських літер (`ы, э, ъ, ё`), 0 порушених плейсхолдерів і тегів, 0 відсутніх гліфів.
-* **Відкритий код і безпечний патчер (~1.8 МБ):** інсталятор не містить жодних оригінальних ресурсів гри — він оновлює ваші файли на місці й створює автоматичну резервну копію `_ukrainizer_backup`.
+* **Відкритий код і безпечний патчер (~1.9 МБ):** інсталятор не містить жодних оригінальних ресурсів гри — він оновлює ваші файли на місці й створює автоматичну резервну копію `_ukrainizer_backup`.
 
 ---
 
@@ -89,8 +89,8 @@ Nioh_UK_Installer_v1.0.exe --status "C:\Шлях\до\Nioh"
 ## Контрольні суми (SHA-256)
 
 ```text
-Nioh_UK_Installer_v1.0.exe (1 886 720 байт): 54913FA1A938A748C63FCB5FE9F6D7DBDDBB043BDDDCF4C7305F00DA7C6E0966
-Nioh_UK_Installer_v1.0.zip (1 845 406 байт): D0173A178193805BD7B97F755EE4DB27F6762DB4F7963A72EEE4A831B9AFF29E
+Nioh_UK_Installer_v1.0.exe (2 030 080 байт): 5D450DBE7ECD6B855988F1C561FC0952C48B9A073A93F3DAC1AD7BC07A315A2A
+Nioh_UK_Installer_v1.0.zip (1 989 006 байт): 0E35085DA86FA9B623E5268C2EF17AC625FA915EA6F6F35B2A5A5322EA647B5A
 ```
 
 ---

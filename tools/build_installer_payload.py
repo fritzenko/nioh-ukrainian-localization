@@ -171,4 +171,8 @@ def build_icon(out_ico: str) -> None:
 if __name__ == "__main__":
     inst_dir = os.path.join(ROOT_DIR, "installer")
     build_payload(os.path.join(inst_dir, "uk_patch_payload.dat"))
-    build_icon(os.path.join(inst_dir, "nioh_uk.ico"))
+    ico_path = os.path.join(inst_dir, "nioh_uk.ico")
+    if not os.path.exists(ico_path):
+        build_icon(ico_path)
+    else:
+        print(f"[OK] Keeping existing custom icon {ico_path}")

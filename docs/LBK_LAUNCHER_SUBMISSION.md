@@ -11,7 +11,7 @@
 * **Покриття:** 100% усіх текстів базової гри та всіх 3 DLC + Безодня + PvP + лаунчер (13 473 рядки), нативні шрифти (`І, і, Ї, ї, Є, є, Ґ, ґ`), 126 графічних текстур (головне меню, цитати, 48 босів, 41 банер місій).
 * **Замінювана мова:** Російська (перемикається в самій грі: `SYSTEM → LANGUAGE SETTINGS → TEXT → Russian`, після чого одразу відображається як `Українська`).
 * **Особливості перекладу:** Сучасна українська транскрипція з японської за системою О. Коваленка (без російської прокладки Поліванова), виправлені помилки офіційної локалізації, 0% російських залишків.
-* **Тип дистрибутива:** Самодостатній патчер-інсталятор `Nioh_UK_Installer_v1.0.exe` (~1.8 МБ, .NET Framework 4.x, 0 зовнішніх залежностей, не містить оригінальних ресурсів гри).
+* **Тип дистрибутива:** Самодостатній патчер-інсталятор `Nioh_UK_Installer_v1.0.exe` (~1.9 МБ, .NET Framework 4.x, 0 зовнішніх залежностей, не містить оригінальних ресурсів гри).
 
 ## Команди тихого встановлення / видалення для інтеграції в LBK Launcher
 
@@ -46,8 +46,8 @@
 * **Пряме посилання на `.exe`:** https://github.com/fritzenko/nioh-ukrainian-localization/releases/download/v1.0.0/Nioh_UK_Installer_v1.0.exe
 * **Пряме посилання на `.zip`:** https://github.com/fritzenko/nioh-ukrainian-localization/releases/download/v1.0.0/Nioh_UK_Installer_v1.0.zip
 * **SHA-256 (`SHA256.txt`):** https://github.com/fritzenko/nioh-ukrainian-localization/releases/download/v1.0.0/SHA256.txt
-  * `Nioh_UK_Installer_v1.0.exe`: `54913FA1A938A748C63FCB5FE9F6D7DBDDBB043BDDDCF4C7305F00DA7C6E0966`
-  * `Nioh_UK_Installer_v1.0.zip`: `D0173A178193805BD7B97F755EE4DB27F6762DB4F7963A72EEE4A831B9AFF29E`
+  * `Nioh_UK_Installer_v1.0.exe`: `5D450DBE7ECD6B855988F1C561FC0952C48B9A073A93F3DAC1AD7BC07A315A2A`
+  * `Nioh_UK_Installer_v1.0.zip`: `0E35085DA86FA9B623E5268C2EF17AC625FA915EA6F6F35B2A5A5322EA647B5A`
 
 ## Подання в LBK Launcher / KULI
 
